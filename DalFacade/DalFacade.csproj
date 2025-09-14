@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <BaseOutPutPath>$(solutionDir)\bin\</BaseOutPutPath>
+	  <OutPutPath>$(solutionDir)\bin\</OutPutPath>
+	  <AppendTargetFrameworkToOutPutPath>false</AppendTargetFrameworkToOutPutPath>
+	  <AppendRunTimeIdentifierToOutPutPath>false</AppendRunTimeIdentifierToOutPutPath>
+	  <UseCommonOutPutDirectory>true</UseCommonOutPutDirectory>
+	  <RootNamespace />
+  </PropertyGroup>
+	
+	
+</Project>

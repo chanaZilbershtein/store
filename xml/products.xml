@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProduct xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Product>
+    <Id>107</Id>
+    <ProductName>חומש שמות</ProductName>
+    <Category>קודש</Category>
+    <Price>20</Price>
+    <CountInStock>63</CountInStock>
+  </Product>
+  <Product>
+    <Id>108</Id>
+    <ProductName>מפי הטף</ProductName>
+    <Category>ילדים</Category>
+    <Price>30</Price>
+    <CountInStock>2</CountInStock>
+  </Product>
+  <Product>
+    <Id>110</Id>
+    <ProductName>אלי לומד להיזהר</ProductName>
+    <Category>ילדים</Category>
+    <Price>20</Price>
+    <CountInStock>36</CountInStock>
+  </Product>
+  <Product>
+    <Id>103</Id>
+    <ProductName>חומש בראשית</ProductName>
+    <Category>קודש</Category>
+    <Price>20</Price>
+    <CountInStock>5</CountInStock>
+  </Product>
+  <Product>
+    <Id>102</Id>
+    <ProductName>איסתרק</ProductName>
+    <Category>מבוגרים</Category>
+    <Price>60</Price>
+    <CountInStock>47</CountInStock>
+  </Product>
+  <Product>
+    <Id>101</Id>
+    <ProductName>חלונות אור</ProductName>
+    <Category>נוער</Category>
+    <Price>40</Price>
+    <CountInStock>95</CountInStock>
+  </Product>
+  <Product>
+    <Id>104</Id>
+    <ProductName>שמך לא שכחנו</ProductName>
+    <Category>ביולוגיה</Category>
+    <Price>60.9</Price>
+    <CountInStock>12</CountInStock>
+  </Product>
+</ArrayOfProduct>

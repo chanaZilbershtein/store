@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCustomer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Customer>
+    <Id>215110669</Id>
+    <CustName>chani</CustName>
+    <Address>mesilat yossef 46</Address>
+    <Phone>0583245620</Phone>
+  </Customer>
+  <Customer>
+    <Id>328309604</Id>
+    <CustName>pnina</CustName>
+    <Address>kzhot hchoshen 3</Address>
+    <Phone>0548583569</Phone>
+  </Customer>
+  <Customer>
+    <Id>31674658</Id>
+    <CustName>tzipi</CustName>
+    <Address />
+    <Phone>0548424097</Phone>
+  </Customer>
+  <Customer>
+    <Id>546987123</Id>
+    <CustName>chaim</CustName>
+    <Address>Rashbi</Address>
+    <Phone />
+  </Customer>
+  <Customer>
+    <Id>456</Id>
+    <CustName>תהילה</CustName>
+    <Address>יסודות</Address>
+    <Phone>0540540540</Phone>
+  </Customer>
+</ArrayOfCustomer>

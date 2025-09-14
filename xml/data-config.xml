@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <NextProductId>111</NextProductId>
+  <NextSaleId>216</NextSaleId>
+  <!--<productindex>productMInId</productindex>
+	<saleindex>saleMInId</saleindex>-->
+</config>
